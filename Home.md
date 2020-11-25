@@ -32,6 +32,7 @@ Como no, nos gustaría crear una herramienta escalable, esto, que cualquier pers
 Empezaremos poco a poco, y esperamos ir añadiendo cada vez más capacidades.
 
 **Información de desarrollo**
+
 [[Estructura|desa-estructura]]
 
 
