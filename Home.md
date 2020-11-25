@@ -34,7 +34,7 @@ Empezaremos poco a poco, y esperamos ir añadiendo cada vez más capacidades.
 
 **Información de desarrollo**
 
-[[Estructura y conceptos|desa-estructura_conceptos]]
+[[Estructura y conceptos|DES-Estructura-y-Conceptos]]
 
 
 **Información de usuario**
