@@ -7,6 +7,7 @@ Esta página servirá de índice para toda la documentación desarrollada. Disti
 * Usuario. Útil para saber como usar la herramienta.
 
 **Objetivo del proyecto**
+
 Lo primero es introducir el proyecto. Nosotros, como profesionales de la ciberseguridad, nos enfrentamos a numerosos [DFIR](https://en.wikipedia.org/wiki/Digital_forensics). Si tú también tienes los mismos retos, ¿nunca te has sentido abrumado por la cantidad de logs a analizar? ¿No tienes la sensación que esa IP que estas verificando ya la has verificado antes? ¿No tienes que hacer mucho trabajo manual y estar pico y pala analizando, anotando y tirando de muchos Excel?
 
 Pues nosotros sí. Y por eso, hartos de tanto Excel, hemos querido desarrollar algo que nos facilite la vida. 
