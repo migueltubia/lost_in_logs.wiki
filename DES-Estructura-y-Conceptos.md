@@ -42,5 +42,24 @@ Para poder realizar estas funciones, necesitamos:
 * Una BD dónde almacenar la información de forma relacionada.
 * Un sistema de visualización.
 
-Se deciden las siguientes tecnologías:
+Se deciden las siguientes tecnologías para los diferentes tipos de logs que se pueden recoger:
 
+* Para ficheros de texto, se usará pygrok.
+* Para logs de Windows en evtx, se usará python-evtx.
+* Para logs en formato JSON, se usará la propia librería JSON de Python.
+* Para logs en XML, se usará la propia librería XML de Python.
+
+Además, se usarán:
+
+* Neo4J como BD de grafos para almacenar la información.
+* Como servidor Web para visualizar los datos, POR DEFINIR.
+
+De forma resumida, la cosa quedaría así:
+
+Fichero de log --> Parseo y Normalización --> Neo4J --> Visualización Web
+
+Para cada fichero se realizarán las siguientes acciones:
+
+* Leer el fichero línea a línea.
+* Parsear y recoger [los datos necesarios](DES Nomenclatura).
+* [Almacenar los datos en la BD](DES DataBase).
