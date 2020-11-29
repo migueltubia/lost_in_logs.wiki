@@ -61,5 +61,5 @@ Fichero de log --> Parseo y Normalización --> Neo4J --> Visualización Web
 Para cada fichero se realizarán las siguientes acciones:
 
 * Leer el fichero línea a línea.
-* Parsear y recoger [los datos necesarios](DES Nomenclatura).
-* [Almacenar los datos en la BD](DES DataBase).
+* Parsear y recoger [[los datos necesarios|DES Nomenclatura]].
+* [[Almacenar los datos en la BD|DES DataBase]].
