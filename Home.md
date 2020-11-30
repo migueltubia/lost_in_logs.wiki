@@ -35,6 +35,8 @@ Empezaremos poco a poco, y esperamos ir añadiendo cada vez más capacidades.
 **Información de desarrollo**
 
 [[Estructura y conceptos|DES-Estructura-y-Conceptos]]
+[[Nomenclatura y diccionario de datos|DES Nomenclatura]].
+[[Almacenamiento en la BD|DES DataBase]].
 
 
 **Información de usuario**
