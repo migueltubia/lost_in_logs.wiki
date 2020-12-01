@@ -14,7 +14,6 @@ Y cada fichero identificará los campos que se necesitan de distinta forma.
 
 A alto nivel se puede definir el esquema de la siguiente forma:
 
-`
     BD <-- Engine <-- Parser <-- Parser_Text <-- Fortinet
 
                                              <-- Palo alto
@@ -23,6 +22,6 @@ A alto nivel se puede definir el esquema de la siguiente forma:
 
                              <-- Parser_Win
 
-                             <-- Parser_XML`
+                             <-- Parser_XML
 
 
